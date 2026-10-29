@@ -1,0 +1,8 @@
+data/
+checkpoints/
+experiments/
+.git/
+**/__pycache__/
+.pytest_cache/
+.env
+docs/presentation/
